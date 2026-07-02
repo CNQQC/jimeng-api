@@ -46,6 +46,7 @@ export const OMNI_BENEFIT_TYPE_FAST = "dreamina_seedance_20_fast_with_video";
 // 图像模型映射
 export const IMAGE_MODEL_MAP = {
   "jimeng-5.0": "high_aes_general_v50",
+  "jimeng-4.7": "high_aes_general_v43",
   "jimeng-4.6": "high_aes_general_v42",
   "jimeng-4.5": "high_aes_general_v40l",
   "jimeng-4.1": "high_aes_general_v41",
@@ -66,6 +67,7 @@ export const IMAGE_MODEL_MAP_US = {
 // 图像模型映射 - 亚洲国际站 (HK/JP/SG)
 export const IMAGE_MODEL_MAP_ASIA = {
   "jimeng-5.0": "high_aes_general_v50",
+  "jimeng-4.7": "high_aes_general_v43",
   "jimeng-4.6": "high_aes_general_v42",
   "jimeng-4.5": "high_aes_general_v40l",
   "jimeng-4.1": "high_aes_general_v41",
@@ -78,6 +80,9 @@ export const IMAGE_MODEL_MAP_ASIA = {
 // 视频模型映射 - 国内站 (CN)
 export const VIDEO_MODEL_MAP = {
   "jimeng-video-seedance-2.0": "dreamina_seedance_40_pro",
+  "jimeng-video-seedance-2.0-vip": "dreamina_seedance_40_pro_vision",
+  "jimeng-video-seedance-2.0-mini": "dreamina_seedance_40_mini",
+  "jimeng-video-seedance-2.0-fast-vip": "dreamina_seedance_40_vision",
   "jimeng-video-seedance-2.0-fast": "dreamina_seedance_40",
   "jimeng-video-3.5-pro": "dreamina_ic_generate_video_model_vgfm_3.5_pro",
   "jimeng-video-3.0-pro": "dreamina_ic_generate_video_model_vgfm_3.0_pro",

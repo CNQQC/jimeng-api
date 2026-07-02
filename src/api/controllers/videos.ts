@@ -43,8 +43,21 @@ function getVideoBenefitType(model: string): string {
   if (model.includes("sora2")) {
     return "generate_video_sora2";
   }
+  // Seedance 2.0 VIP (dreamina_seedance_40_pro_vision)：必须先于 40_pro / 40_vision 检查
+  if (model.includes("40_pro_vision")) {
+    return "seedance_20_pro_720p_output";
+  }
+  // Seedance 2.0 基础版 (dreamina_seedance_40_pro)：旧格式 benefit_type
   if (model.includes("40_pro")) {
     return "dreamina_video_seedance_20_pro";
+  }
+  // Seedance 2.0 mini (dreamina_seedance_40_mini)：抓包得到的 benefit_type
+  if (model.includes("40_mini")) {
+    return "seedance_20_mini_720p_output";
+  }
+  // Seedance 2.0 Fast VIP (dreamina_seedance_40_vision)：抓包得到的 benefit_type
+  if (model.includes("40_vision")) {
+    return "seedance_20_fast_720p_output";
   }
   if (model.includes("40")) {
     return "dreamina_seedance_20_fast";
